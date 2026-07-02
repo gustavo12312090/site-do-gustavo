@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fato ou Fake? - Cartões de Notícias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Fato ou Fake? Passe o mouse para descobrir!</h1>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <p>Cientistas descobrem espécie de polvo que consegue voar por até 10 minutos para fugir de predadores.</p>
+                </div>
+                <div class="card-back falso">
+                    <h3>FALSO ❌</h3>
+                    <p>Polvos são exclusivamente aquáticos. Embora existam lulas que "planam", nenhum polvo voa.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <p>O deserto do Saara registrou queda de neve e cobriu as dunas de gelo.</p>
+                </div>
+                <div class="card-back verdadeiro">
+                    <h3>VERDADEIRO  </h3>
+                    <p>Fenômeno raro, mas real! Já aconteceu algumas vezes no inverno devido a frentes frias úmidas na Argélia.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <p>Nova atualização de smartphone permite carregar 100% da bateria em 2 minutos usando o calor das mãos.</p>
+                </div>
+                <div class="card-back falso">
+                    <h3>FALSO ❌</h3>
+                    <p>O carregamento depende de hardware e química. O calor do corpo não gera essa energia e pode danificar a bateria.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

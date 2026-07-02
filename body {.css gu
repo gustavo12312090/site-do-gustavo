@@ -1,0 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Estrutura do Cartão 3D */
+.card {
+    background-color: transparent;
+    width: 250px;
+    height: 300px;
+    perspective: 1000px; /* Efeito 3D */
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* Efeito de girar ao passar o mouse */
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /* Esconde o verso enquanto gira */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Design da Frente */
+.card-front {
+    background-color: #ffffff;
+    color: #333;
+    font-weight: bold;
+    border: 2px solid #ddd;
+}
+
+/* Design do Verso */
+.card-back {
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.verdadeiro {
+    background-color: #2ec4b6;
+}
+
+.falso {
+    background-color: #e71d36;
+}
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Estrutura do Cartão 3D */
+.card {
+    background-color: transparent;
+    width: 250px;
+    height: 300px;
+    perspective: 1000px; /* Efeito 3D */
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* Efeito de girar ao passar o mouse */
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /* Esconde o verso enquanto gira */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Design da Frente */
+.card-front {
+    background-color: #ffffff;
+    color: #333;
+    font-weight: bold;
+    border: 2px solid #ddd;
+}
+
+/* Design do Verso */
+.card-back {
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.verdadeiro {
+    background-color: #2ec4b6;
+}
+
+.falso {
+    background-color: #e71d36;
+}
